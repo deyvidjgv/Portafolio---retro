@@ -1,0 +1,711 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0" />
+    <title>Dev_jgv — Portafolio</title>
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com" />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="style.css" />
+  </head>
+  <body>
+    <div id="bg-host"></div>
+
+    <div class="page">
+      <header class="navbar">
+        <a
+          href="#inicio"
+          class="logo">
+          Dev
+          <span class="blink">_</span>
+          jgv
+        </a>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="mainNav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav
+          class="nav"
+          id="mainNav">
+          <a
+            href="#inicio"
+            class="nav-link active">
+            <span class="bullet">▶</span>
+            Home
+          </a>
+          <a
+            href="#sobre-mi"
+            class="nav-link">
+            <span class="bullet">▶</span>
+            Sobre mí
+          </a>
+          <a
+            href="#formacion"
+            class="nav-link">
+            <span class="bullet">▶</span>
+            Formación
+          </a>
+          <a
+            href="#experiencia"
+            class="nav-link">
+            <span class="bullet">▶</span>
+            Experiencia
+          </a>
+          <a
+            href="#proyectos"
+            class="nav-link">
+            <span class="bullet">▶</span>
+            Proyectos
+          </a>
+          <a
+            href="#skills"
+            class="nav-link">
+            <span class="bullet">▶</span>
+            Skills
+          </a>
+          <a
+            href="#contacto"
+            class="nav-link">
+            <span class="bullet">▶</span>
+            Contacto
+          </a>
+        </nav>
+      </header>
+
+      <main>
+        <section
+          id="inicio"
+          class="hero"
+          data-amb="0">
+          <div class="hero-inner">
+            <div class="avatar-frame">
+              <img
+                src="deyvid.png"
+                alt="Foto de Deyvid Godoy" />
+            </div>
+            <div
+              class="hero-text"
+              data-bg-dim>
+              <p class="eyebrow">// desarrollo & diseño web</p>
+              <h1 class="hero-title">
+                Dev
+                <span class="mark">_</span>
+                jgv
+              </h1>
+              <p class="hero-role">
+                Deyvid Javier Godoy Velandia — Desarrollador de Software &
+                Diseñador Web
+              </p>
+              <p
+                class="hero-bio"
+                id="typedBio"></p>
+              <a
+                href="#proyectos"
+                class="btn btn-primary">
+                Ver proyectos ▶
+              </a>
+            </div>
+          </div>
+          <p class="scroll-hint">Desplázate para conocer más ▼</p>
+        </section>
+
+        <section
+          id="sobre-mi"
+          class="section"
+          data-amb="0.35">
+          <div
+            class="section-head"
+            data-bg-dim>
+            <h2 class="section-title">Sobre mí</h2>
+            <p class="section-sub">quién soy detrás del código y el diseño</p>
+          </div>
+
+          <div
+            class="about-box"
+            data-bg-dim>
+            <p>
+              Estudiante de Desarrollo de Software apasionado por la
+              programación y el diseño web. Mi enfoque no es acumular
+              tecnologías por acumular, sino profundizar en el ecosistema web
+              para construir soluciones visuales atractivas, funcionales y
+              altamente escalables.
+            </p>
+            <p>
+              Me apasiona investigar, entender la lógica y la estética detrás de
+              cada interfaz, y transformar ideas en experiencias digitales
+              fluidas. Destaco por ser una persona proactiva, sociable y con un
+              estilo de liderazgo democrático enfocado en construir en equipo.
+            </p>
+            <div class="about-traits">
+              <span class="tag tag-outline">Diseño Web</span>
+              <span class="tag tag-outline">Desarrollo Frontend</span>
+              <span class="tag tag-outline">Aprendizaje continuo</span>
+              <span class="tag tag-outline">Investigación</span>
+              <span class="tag tag-outline">Trabajo en equipo</span>
+              <span class="tag tag-outline">Liderazgo democrático</span>
+              <span class="tag tag-outline">Creatividad</span>
+              <span class="tag tag-outline">Empatía</span>
+              <span class="tag tag-outline">Adaptabilidad</span>
+              <span class="tag tag-outline">Hábito de estudio</span>
+            </div>
+          </div>
+        </section>
+
+        <section
+          id="formacion"
+          class="section"
+          data-amb="0.6">
+          <div
+            class="section-head"
+            data-bg-dim>
+            <h2 class="section-title">Formación</h2>
+            <p class="section-sub">estudios y certificaciones</p>
+          </div>
+
+          <div
+            class="timeline"
+            data-bg-dim>
+            <article class="timeline-item">
+              <div class="timeline-meta">
+                <span class="timeline-date">Nov – Dic 2024</span>
+              </div>
+              <div class="timeline-body">
+                <h3 class="timeline-title">Análisis de Datos</h3>
+                <p class="timeline-place">Talento Tech · Cúcuta</p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-meta">
+                <span class="timeline-date">Feb 2025 – Actualidad</span>
+              </div>
+              <div class="timeline-body">
+                <h3 class="timeline-title">
+                  Técnico Laboral en Desarrollo de Software
+                </h3>
+                <p class="timeline-place">Campuslands · Cúcuta</p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-meta">
+                <span class="timeline-date">2020</span>
+              </div>
+              <div class="timeline-body">
+                <h3 class="timeline-title">Bachiller</h3>
+                <p class="timeline-place">Colegio INEM José Eusebio Caro</p>
+              </div>
+            </article>
+          </div>
+
+          <div
+            class="cert-lang"
+            data-bg-dim>
+            <div class="cert-block">
+              <h4>Certificaciones</h4>
+              <ul class="cert-list">
+                <li>
+                  <a
+                    href="https://app.certika.co/certificate/MTQ3NjYz"
+                    target="_blank"
+                    rel="noopener">
+                    Programación Nivel Básico — Talento Tech
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://app.certika.co/certificate/OTQwNTc="
+                    target="_blank"
+                    rel="noopener">
+                    Análisis de Datos — Talento Tech
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <div class="cert-block">
+              <h4>Idiomas</h4>
+              <p class="lang-value">Inglés — A2</p>
+            </div>
+          </div>
+        </section>
+
+        <section
+          id="experiencia"
+          class="section"
+          data-amb="0.85">
+          <div
+            class="section-head"
+            data-bg-dim>
+            <h2 class="section-title">Experiencia</h2>
+            <p class="section-sub">proyectos en producción y trayectoria</p>
+          </div>
+
+          <p
+            class="exp-profile"
+            data-bg-dim>
+            Desarrollador de Software con experiencia práctica en la creación y despliegue de sistemas POS e interfaces de tiempo real para el sector comercial y gastronómico en Cúcuta. Especializado en aplicaciones PWA de alta velocidad sin frameworks pesados, arquitectura multi-rol, Firebase Realtime DB/Firestore (SSE), despliegue continuo y control de versiones con Git/GitHub.
+          </p>
+
+          <div class="exp-list">
+            <article class="exp-card">
+              <h3 class="exp-card-title">
+                Rodizio Cúcuta — Sistema POS & Gestión de Comandas en Tiempo Real (En Producción)
+              </h3>
+              <p class="exp-card-desc">
+                Desarrollo e implementación de una plataforma PWA de tiempo real para la operación integral del restaurante Rodizio Cúcuta. Incluye login unificado multi-rol, toma de comandas táctil para meseros, panel Kanban de cocina con alertas sonoras en vivo, facturación/caja con reporte a Excel y auto-pedidos mediante códigos QR de mesa desde el móvil del cliente.
+              </p>
+              <div class="exp-tags">
+                <span class="tag tag-outline">JavaScript (ES Modules)</span>
+                <span class="tag tag-outline">Firebase Realtime DB (SSE)</span>
+                <span class="tag tag-outline">PWA Service Workers</span>
+                <span class="tag tag-outline">Firebase Hosting</span>
+                <span class="tag tag-outline">Pedidos QR</span>
+              </div>
+            </article>
+
+            <article class="exp-card">
+              <h3 class="exp-card-title">
+                2x1 Pizza Cúcuta — Sistema POS PWA & Gestión Operativa por Estaciones (En Producción)
+              </h3>
+              <p class="exp-card-desc">
+                Desarrollo de un sistema POS completo para pizzería con gestión de comandas por mesas, para llevar y domicilios. Incluye tablero de cocina por líneas y estaciones (barra/cocina), arqueo de caja con pagos divididos/mixtos, reportes y menú público por código QR para el comensal.
+              </p>
+              <div class="exp-tags">
+                <span class="tag tag-outline">JavaScript</span>
+                <span class="tag tag-outline">Firebase SSE</span>
+                <span class="tag tag-outline">PWA</span>
+                <span class="tag tag-outline">Export Excel</span>
+                <span class="tag tag-outline">Firebase Hosting</span>
+              </div>
+            </article>
+
+            <article class="exp-card">
+              <h3 class="exp-card-title">
+                Maxi Wou Wou — Sistema web de pedidos para negocio de comida
+              </h3>
+              <p class="exp-card-desc">
+                Desarrollo de un sistema donde los clientes hacen sus pedidos desde una página web, que se registran directamente en el sistema del negocio.
+              </p>
+              <div class="exp-tags">
+                <span class="tag tag-outline">HTML</span>
+                <span class="tag tag-outline">CSS</span>
+                <span class="tag tag-outline">JavaScript</span>
+                <span class="tag tag-outline">Netlify</span>
+                <span class="tag tag-outline">Firebase</span>
+              </div>
+            </article>
+
+            <article class="exp-card">
+              <h3 class="exp-card-title">
+                Domingos donde Marta — Sistema de ventas para negocio gastronómico
+              </h3>
+              <p class="exp-card-desc">
+                Desarrollo de un sistema para registrar ventas y tomar pedidos, facilitando el control de productos y pedidos del negocio.
+              </p>
+              <div class="exp-tags">
+                <span class="tag tag-outline">HTML</span>
+                <span class="tag tag-outline">CSS</span>
+                <span class="tag tag-outline">JavaScript</span>
+                <span class="tag tag-outline">GitHub</span>
+                <span class="tag tag-outline">Netlify</span>
+                <span class="tag tag-outline">Firebase</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section
+          id="proyectos"
+          class="section"
+          data-amb="1">
+          <div
+            class="section-head"
+            data-bg-dim>
+            <h2 class="section-title">
+              <span class="tag tag-accent">01</span>
+              Proyectos
+            </h2>
+            <p class="section-sub">una selección de proyectos recientes</p>
+          </div>
+
+          <div class="projects">
+            <div class="project-features">
+              <article class="project-feature">
+                <div class="project-kicker">
+                  proyecto principal · gestión financiera pwa
+                </div>
+                <h3 class="project-feature-title">CrediDev — Sistema de Cobranza Diaria</h3>
+                <p class="project-feature-desc">
+                  Aplicación Web Progresiva (PWA) para gestión financiera y cobranza diaria en campo. Permite controlar rutas de cobro con GPS, administrar clientes y créditos, registrar pagos y recargos, llevar arqueo de caja diario, generar reportes PDF y operar offline con sincronización en tiempo real.
+                </p>
+                <div class="project-feature-side">
+                  <div class="project-tags">
+                    <span class="tag tag-outline">React 18</span>
+                    <span class="tag tag-outline">Vite</span>
+                    <span class="tag tag-outline">Tailwind CSS</span>
+                    <span class="tag tag-outline">Firebase Firestore</span>
+                    <span class="tag tag-outline">PWA</span>
+                    <span class="tag tag-outline">GPS</span>
+                  </div>
+                  <a
+                    href="https://credidev.netlify.app/login"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-primary">
+                    Ver proyecto ▶
+                  </a>
+                </div>
+              </article>
+            </div>
+
+            <div class="project-grid">
+              <article class="project-card">
+                <div class="project-kicker">gestión de pedidos</div>
+                <h3 class="project-card-title">Maxi Wouwou</h3>
+                <p class="project-card-desc">
+                  Sistema de ventas y pedidos para negocio gastronómico con panel de autenticación y registro de operaciones.
+                </p>
+                <div class="project-tags">
+                  <span class="tag tag-outline">JavaScript</span>
+                  <span class="tag tag-outline">Firebase</span>
+                  <span class="tag tag-outline">Netlify</span>
+                </div>
+                <a
+                  href="https://maxi-wouwou.netlify.app/login.html"
+                  target="_blank"
+                  rel="noopener"
+                  class="project-card-cta">
+                  Ver proyecto ▶
+                </a>
+              </article>
+
+              <article class="project-card">
+                <div class="project-kicker">este sitio · en vivo</div>
+                <h3 class="project-card-title">Portafolio interactivo</h3>
+                <p class="project-card-desc">
+                  El sitio que estás explorando ahora mismo: cuatro ambientes
+                  que se transforman con el scroll sobre un motor de partículas
+                  escrito a mano en Canvas, sin frameworks.
+                </p>
+                <div class="project-tags">
+                  <span class="tag tag-outline">HTML</span>
+                  <span class="tag tag-outline">CSS</span>
+                  <span class="tag tag-outline">Canvas</span>
+                </div>
+                <a
+                  href="https://github.com/deyvidjgv"
+                  target="_blank"
+                  rel="noopener"
+                  class="project-card-cta">
+                  Ver código ▶
+                </a>
+              </article>
+
+              <article class="project-card">
+                <div class="project-kicker">planta de producción · web components</div>
+                <h3 class="project-card-title">Sistema ACME</h3>
+                <p class="project-card-desc">
+                  Sistema de producción para una planta ficticia en Macondo.
+                  Módulos de inventario, producción y reportes, con Web
+                  Components propios y Firebase.
+                </p>
+                <div class="project-tags">
+                  <span class="tag tag-outline">JavaScript</span>
+                  <span class="tag tag-outline">Firebase</span>
+                  <span class="tag tag-outline">Web Components</span>
+                </div>
+                <a
+                  href="https://acme-deyvid.netlify.app/"
+                  target="_blank"
+                  rel="noopener"
+                  class="project-card-cta">
+                  Ver proyecto ▶
+                </a>
+              </article>
+
+              <article class="project-card">
+                <div class="project-kicker">simulador financiero</div>
+                <h3 class="project-card-title">Renta Fija CO</h3>
+                <p class="project-card-desc">
+                  Simulador interactivo de inversión en renta fija para el
+                  mercado colombiano: CDT, TES y comparador de productos con
+                  gráficos animados.
+                </p>
+                <div class="project-tags">
+                  <span class="tag tag-outline">JavaScript</span>
+                  <span class="tag tag-outline">HTML</span>
+                  <span class="tag tag-outline">CSS</span>
+                </div>
+                <a
+                  href="https://rentafija.netlify.app/"
+                  target="_blank"
+                  rel="noopener"
+                  class="project-card-cta">
+                  Ver proyecto ▶
+                </a>
+              </article>
+
+              <article class="project-card">
+                <div class="project-kicker">consumo de api · pokéapi</div>
+                <h3 class="project-card-title">Pokédex</h3>
+                <p class="project-card-desc">
+                  Pokédex interactiva que consulta la PokéAPI en tiempo real
+                  para mostrar información, tipos y estadísticas de cada
+                  Pokémon.
+                </p>
+                <div class="project-tags">
+                  <span class="tag tag-outline">JavaScript</span>
+                  <span class="tag tag-outline">HTML</span>
+                  <span class="tag tag-outline">CSS</span>
+                </div>
+                <a
+                  href="https://deyvidjgv.github.io/pokedex/"
+                  target="_blank"
+                  rel="noopener"
+                  class="project-card-cta">
+                  Ver proyecto ▶
+                </a>
+              </article>
+            </div>
+          </div>
+          <p class="section-note">
+            ↑ pasa el mouse por las constelaciones del fondo para ver su nombre
+          </p>
+        </section>
+
+        <section
+          id="skills"
+          class="section"
+          data-amb="2">
+          <div
+            class="section-head"
+            data-bg-dim>
+            <h2 class="section-title">
+              <span class="tag tag-accent">02</span>
+              Skills
+            </h2>
+            <p class="section-sub">tecnologías y herramientas</p>
+          </div>
+
+          <div class="skills-list">
+            <button
+              class="skill-row"
+              data-skill-index="0">
+              <span class="skill-icon">DW</span>
+              <span class="skill-name">Diseño Web & UI</span>
+              <span class="skill-bar">
+                <span
+                  class="skill-bar-fill"
+                  style="width: 88%"></span>
+              </span>
+            </button>
+            <button
+              class="skill-row"
+              data-skill-index="1">
+              <span class="skill-icon">JS</span>
+              <span class="skill-name">JavaScript</span>
+              <span class="skill-bar">
+                <span
+                  class="skill-bar-fill"
+                  style="width: 86%"></span>
+              </span>
+            </button>
+            <button
+              class="skill-row"
+              data-skill-index="2">
+              <span class="skill-icon">RC</span>
+              <span class="skill-name">React 18</span>
+              <span class="skill-bar">
+                <span
+                  class="skill-bar-fill"
+                  style="width: 80%"></span>
+              </span>
+            </button>
+            <button
+              class="skill-row"
+              data-skill-index="3">
+              <span class="skill-icon">H</span>
+              <span class="skill-name">HTML5</span>
+              <span class="skill-bar">
+                <span
+                  class="skill-bar-fill"
+                  style="width: 92%"></span>
+              </span>
+            </button>
+            <button
+              class="skill-row"
+              data-skill-index="4">
+              <span class="skill-icon">CSS</span>
+              <span class="skill-name">CSS3 & Tailwind</span>
+              <span class="skill-bar">
+                <span
+                  class="skill-bar-fill"
+                  style="width: 85%"></span>
+              </span>
+            </button>
+            <button
+              class="skill-row"
+              data-skill-index="5">
+              <span class="skill-icon">FB</span>
+              <span class="skill-name">Firebase / Firestore</span>
+              <span class="skill-bar">
+                <span
+                  class="skill-bar-fill"
+                  style="width: 75%"></span>
+              </span>
+            </button>
+            <button
+              class="skill-row"
+              data-skill-index="6">
+              <span class="skill-icon">WC</span>
+              <span class="skill-name">Web Components</span>
+              <span class="skill-bar">
+                <span
+                  class="skill-bar-fill"
+                  style="width: 66%"></span>
+              </span>
+            </button>
+            <button
+              class="skill-row"
+              data-skill-index="7">
+              <span class="skill-icon">GH</span>
+              <span class="skill-name">GitHub</span>
+              <span class="skill-bar">
+                <span
+                  class="skill-bar-fill"
+                  style="width: 75%"></span>
+              </span>
+            </button>
+            <button
+              class="skill-row"
+              data-skill-index="8">
+              <span class="skill-icon">GT</span>
+              <span class="skill-name">Git</span>
+              <span class="skill-bar">
+                <span
+                  class="skill-bar-fill"
+                  style="width: 72%"></span>
+              </span>
+            </button>
+            <button
+              class="skill-row"
+              data-skill-index="9">
+              <span class="skill-icon">NF</span>
+              <span class="skill-name">Netlify</span>
+              <span class="skill-bar">
+                <span
+                  class="skill-bar-fill"
+                  style="width: 78%"></span>
+              </span>
+            </button>
+            <button
+              class="skill-row"
+              data-skill-index="10">
+              <span class="skill-icon">PY</span>
+              <span class="skill-name">Python</span>
+              <span class="skill-bar">
+                <span
+                  class="skill-bar-fill"
+                  style="width: 60%"></span>
+              </span>
+            </button>
+          </div>
+          <p class="section-note">
+            pasa el mouse sobre una herramienta para ver la conexión en el fondo
+          </p>
+        </section>
+
+        <section
+          id="contacto"
+          class="section"
+          data-amb="3">
+          <div
+            class="section-head"
+            data-bg-dim>
+            <h2 class="section-title">
+              <span class="tag tag-accent">03</span>
+              Contacto
+            </h2>
+            <p class="section-sub">hablemos</p>
+          </div>
+
+          <div class="contact-box">
+            <p class="contact-prompt">&gt; ¿Trabajamos juntos?</p>
+            <a
+              href="CV-Deyvid-Godoy.pdf"
+              download
+              class="btn btn-primary cv-download">
+              Descargar CV ▶
+            </a>
+            <div class="contact-list">
+              <a
+                href="mailto:deyvidjgv12@gmail.com"
+                class="contact-link">
+                <span class="bullet">▶</span>
+                Email
+                <span class="contact-value">deyvidjgv12@gmail.com</span>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/deyvid-godoy-793923252/"
+                target="_blank"
+                rel="noopener"
+                class="contact-link">
+                <span class="bullet">▶</span>
+                LinkedIn
+                <span class="contact-value">/in/deyvid-godoy</span>
+              </a>
+              <a
+                href="https://github.com/deyvidjgv"
+                target="_blank"
+                rel="noopener"
+                class="contact-link">
+                <span class="bullet">▶</span>
+                GitHub
+                <span class="contact-value">@deyvidjgv</span>
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        © 2026 dev_jgv — Deyvid Javier Godoy Velandia
+      </footer>
+    </div>
+
+    <div
+      class="hud"
+      id="hud">
+      <span class="hud-dot"></span>
+      <span
+        class="hud-label"
+        id="hudLabel">
+        00 · ESPACIO PROFUNDO
+      </span>
+      <button
+        class="hud-sound"
+        id="hudSound">
+        sonido on
+      </button>
+    </div>
+
+    <script src="bg-engine.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
